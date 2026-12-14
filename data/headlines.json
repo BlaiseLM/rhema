@@ -1,18 +1,53 @@
 [
   {
-    "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
-    "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=12, tm_hour=19, tm_min=41, tm_sec=31, tm_wday=5, tm_yday=346, tm_isdst=0)"
+    "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
+    "link": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=12, tm_min=24, tm_sec=11, tm_wday=6, tm_yday=347, tm_isdst=0)"
   },
   {
-    "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
-    "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=12, tm_hour=22, tm_min=40, tm_sec=27, tm_wday=5, tm_yday=346, tm_isdst=0)"
+    "title": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
+    "link": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=19, tm_min=47, tm_sec=41, tm_wday=6, tm_yday=347, tm_isdst=0)"
+  },
+  {
+    "title": "Serbian Factory Blasts Fit a Pattern of Mayhem",
+    "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=20, tm_min=46, tm_sec=43, tm_wday=6, tm_yday=347, tm_isdst=0)"
+  },
+  {
+    "title": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
+    "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=22, tm_min=39, tm_sec=32, tm_wday=6, tm_yday=347, tm_isdst=0)"
+  },
+  {
+    "title": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
+    "link": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=7, tm_min=6, tm_sec=34, tm_wday=6, tm_yday=347, tm_isdst=0)"
+  },
+  {
+    "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
+    "link": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=20, tm_min=17, tm_sec=29, tm_wday=6, tm_yday=347, tm_isdst=0)"
+  },
+  {
+    "title": "A Year After Bondi Massacre, Australia Struggles for Unity",
+    "link": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=7, tm_min=5, tm_sec=42, tm_wday=6, tm_yday=347, tm_isdst=0)"
   },
   {
     "title": "Canada and India Reach Sweeping Trade Deal",
     "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=12, tm_hour=23, tm_min=22, tm_sec=38, tm_wday=5, tm_yday=346, tm_isdst=0)"
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=12, tm_hour=23, tm_min=22, tm_sec=39, tm_wday=5, tm_yday=346, tm_isdst=0)"
+  },
+  {
+    "title": "Thousands Heed Netanyahu\u2019s Call to Protest Israel\u2019s New Government",
+    "link": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=10, tm_min=1, tm_sec=4, tm_wday=6, tm_yday=347, tm_isdst=0)"
+  },
+  {
+    "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
+    "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=20, tm_min=16, tm_sec=17, tm_wday=6, tm_yday=347, tm_isdst=0)"
   },
   {
     "title": "Netanyahu Vows to Fight Israel\u2019s New Government. It Might Be His Last Stand.",
@@ -27,52 +62,62 @@
   {
     "title": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
     "link": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=12, tm_hour=13, tm_min=38, tm_sec=58, tm_wday=5, tm_yday=346, tm_isdst=0)"
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=11, tm_min=3, tm_sec=41, tm_wday=6, tm_yday=347, tm_isdst=0)"
   },
   {
-    "title": "From the French Riviera, the Mayor of Cannes Shakes Up France\u2019s Election",
-    "link": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=12, tm_hour=5, tm_min=1, tm_sec=17, tm_wday=5, tm_yday=346, tm_isdst=0)"
+    "title": "Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88",
+    "link": "https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=14, tm_hour=0, tm_min=39, tm_sec=37, tm_wday=0, tm_yday=348, tm_isdst=0)"
+  },
+  {
+    "title": "Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn",
+    "link": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=14, tm_hour=0, tm_min=1, tm_sec=5, tm_wday=0, tm_yday=348, tm_isdst=0)"
+  },
+  {
+    "title": "Rare Earth Shortages Raise the Stakes for Trump\u2019s Meeting With Xi",
+    "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=14, tm_hour=3, tm_min=6, tm_sec=6, tm_wday=0, tm_yday=348, tm_isdst=0)"
+  },
+  {
+    "title": "A Chance for a U.S.-Israel Reset",
+    "link": "https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=20, tm_min=33, tm_sec=32, tm_wday=6, tm_yday=347, tm_isdst=0)"
+  },
+  {
+    "title": "An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search",
+    "link": "https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=14, tm_min=56, tm_sec=7, tm_wday=6, tm_yday=347, tm_isdst=0)"
+  },
+  {
+    "title": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
+    "link": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=10, tm_min=1, tm_sec=0, tm_wday=6, tm_yday=347, tm_isdst=0)"
+  },
+  {
+    "title": "Me, Svalbard and the World\u2019s Last Seeds",
+    "link": "https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=12, tm_min=25, tm_sec=34, tm_wday=6, tm_yday=347, tm_isdst=0)"
+  },
+  {
+    "title": "Death Toll Rises to 13 in Serbia Explosions",
+    "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=10, tm_min=59, tm_sec=29, tm_wday=6, tm_yday=347, tm_isdst=0)"
+  },
+  {
+    "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+    "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=12, tm_hour=19, tm_min=41, tm_sec=31, tm_wday=5, tm_yday=346, tm_isdst=0)"
+  },
+  {
+    "title": "Serbia\u2019s Arms Industry Sold to Ukraine for Years, Audit Shows",
+    "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=20, tm_min=7, tm_sec=5, tm_wday=6, tm_yday=347, tm_isdst=0)"
   },
   {
     "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
     "link": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=12, tm_hour=17, tm_min=38, tm_sec=54, tm_wday=5, tm_yday=346, tm_isdst=0)"
-  },
-  {
-    "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
-    "link": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=12, tm_hour=16, tm_min=3, tm_sec=4, tm_wday=5, tm_yday=346, tm_isdst=0)"
-  },
-  {
-    "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico\u2019s Opening",
-    "link": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=12, tm_hour=10, tm_min=1, tm_sec=38, tm_wday=5, tm_yday=346, tm_isdst=0)"
-  },
-  {
-    "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
-    "link": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=11, tm_hour=21, tm_min=5, tm_sec=26, tm_wday=4, tm_yday=345, tm_isdst=0)"
-  },
-  {
-    "title": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine\u2019s Capital",
-    "link": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=11, tm_hour=18, tm_min=52, tm_sec=53, tm_wday=4, tm_yday=345, tm_isdst=0)"
-  },
-  {
-    "title": "Trump Administration Escalates Pressure on Cuba\u2019s Leadership to Take Exile",
-    "link": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=11, tm_hour=16, tm_min=44, tm_sec=1, tm_wday=4, tm_yday=345, tm_isdst=0)"
-  },
-  {
-    "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
-    "link": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=11, tm_hour=18, tm_min=38, tm_sec=8, tm_wday=4, tm_yday=345, tm_isdst=0)"
-  },
-  {
-    "title": "Serbia\u2019s Arms Industry Sold to Ukraine For Years, Audit Shows",
-    "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=12, tm_hour=18, tm_min=38, tm_sec=47, tm_wday=5, tm_yday=346, tm_isdst=0)"
   },
   {
     "title": "Residents described scenes \u2018straight out of an American movie.\u2019",
@@ -90,9 +135,14 @@
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=12, tm_hour=14, tm_min=18, tm_sec=43, tm_wday=5, tm_yday=346, tm_isdst=0)"
   },
   {
+    "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
+    "link": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=12, tm_hour=16, tm_min=3, tm_sec=4, tm_wday=5, tm_yday=346, tm_isdst=0)"
+  },
+  {
     "title": "Party Favor",
     "link": "https://www.nytimes.com/2026/12/12/briefing/party-favor.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=12, tm_hour=11, tm_min=19, tm_sec=25, tm_wday=5, tm_yday=346, tm_isdst=0)"
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=12, tm_hour=11, tm_min=19, tm_sec=26, tm_wday=5, tm_yday=346, tm_isdst=0)"
   },
   {
     "title": "Canada\u2019s National Security Shifts to Meet a Brave New World",
@@ -103,6 +153,11 @@
     "title": "Ethel Caterham, World\u2019s Oldest Person, Dies at 117",
     "link": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=12, tm_hour=22, tm_min=37, tm_sec=2, tm_wday=5, tm_yday=346, tm_isdst=0)"
+  },
+  {
+    "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico\u2019s Opening",
+    "link": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=12, tm_hour=10, tm_min=1, tm_sec=38, tm_wday=5, tm_yday=346, tm_isdst=0)"
   },
   {
     "title": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
@@ -120,6 +175,11 @@
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=12, tm_hour=13, tm_min=13, tm_sec=31, tm_wday=5, tm_yday=346, tm_isdst=0)"
   },
   {
+    "title": "From the French Riviera, the Mayor of Cannes Shakes Up France\u2019s Election",
+    "link": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=12, tm_hour=5, tm_min=1, tm_sec=17, tm_wday=5, tm_yday=346, tm_isdst=0)"
+  },
+  {
     "title": "Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands",
     "link": "https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html",
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=12, tm_hour=2, tm_min=13, tm_sec=21, tm_wday=5, tm_yday=346, tm_isdst=0)"
@@ -132,7 +192,17 @@
   {
     "title": "Archaeologists Uncover Rare Details Inside Ancient Nubian Church",
     "link": "https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=11, tm_hour=22, tm_min=4, tm_sec=53, tm_wday=4, tm_yday=345, tm_isdst=0)"
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=11, tm_hour=22, tm_min=4, tm_sec=54, tm_wday=4, tm_yday=345, tm_isdst=0)"
+  },
+  {
+    "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+    "link": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=11, tm_hour=21, tm_min=5, tm_sec=26, tm_wday=4, tm_yday=345, tm_isdst=0)"
+  },
+  {
+    "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+    "link": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=11, tm_hour=18, tm_min=38, tm_sec=8, tm_wday=4, tm_yday=345, tm_isdst=0)"
   },
   {
     "title": "Narenda Modi, India\u2019s Prime Minister, Visits Canada and the U.S.: What to Know",
@@ -143,6 +213,11 @@
     "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
     "link": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=12, tm_hour=9, tm_min=2, tm_sec=33, tm_wday=5, tm_yday=346, tm_isdst=0)"
+  },
+  {
+    "title": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine\u2019s Capital",
+    "link": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=11, tm_hour=18, tm_min=52, tm_sec=53, tm_wday=4, tm_yday=345, tm_isdst=0)"
   },
   {
     "title": "What to Know About the U.S. Blockade of Cuba",
@@ -192,7 +267,7 @@
   {
     "title": "India and Britain Are in a Standoff Over Scotch. Here\u2019s a Taste.",
     "link": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=11, tm_hour=10, tm_min=4, tm_sec=24, tm_wday=4, tm_yday=345, tm_isdst=0)"
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=17, tm_min=56, tm_sec=47, tm_wday=6, tm_yday=347, tm_isdst=0)"
   },
   {
     "title": "Xi\u2019s Trump Card: Play Nice With the President and Tune Out Washington",
@@ -205,84 +280,39 @@
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=11, tm_hour=20, tm_min=26, tm_sec=30, tm_wday=4, tm_yday=345, tm_isdst=0)"
   },
   {
-    "title": "Italy\u2019s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
-    "link": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=11, tm_hour=5, tm_min=1, tm_sec=8, tm_wday=4, tm_yday=345, tm_isdst=0)"
+    "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=5, tm_min=47, tm_sec=4, tm_wday=6, tm_yday=347, tm_isdst=0)"
   },
   {
-    "title": "Eisenkot, Israel\u2019s New Prime Minister, Faces Pressure to Change Course Quickly",
-    "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=11, tm_hour=5, tm_min=1, tm_sec=8, tm_wday=4, tm_yday=345, tm_isdst=0)"
+    "title": "Time itself may have a tiny flaw that no clock can escape",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=13, tm_min=13, tm_sec=20, tm_wday=6, tm_yday=347, tm_isdst=0)"
   },
   {
-    "title": "Congressional Democrats greet the new Israeli government with measured hope, and silence.",
-    "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/congressional-democrats-greet-the-new-israeli-government-with-measured-hope-and-silence",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=11, tm_hour=2, tm_min=4, tm_sec=9, tm_wday=4, tm_yday=345, tm_isdst=0)"
+    "title": "Creatine may help build muscle and strength even without exercise",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=5, tm_min=47, tm_sec=39, tm_wday=6, tm_yday=347, tm_isdst=0)"
   },
   {
-    "title": "Eisenkot hopes to heal Israel. His opponents seem bent on sowing division.",
-    "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-hopes-to-heal-israel-his-opponents-seem-bent-on-sowing-division",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=11, tm_hour=1, tm_min=33, tm_sec=21, tm_wday=4, tm_yday=345, tm_isdst=0)"
+    "title": "Scientists crack nature\u2019s secret recipe for a lifesaving cancer drug",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=2, tm_min=0, tm_sec=44, tm_wday=6, tm_yday=347, tm_isdst=0)"
   },
   {
-    "title": "Palestinians React to New Israeli Government and Netanyahu\u2019s Ouster",
-    "link": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=11, tm_hour=18, tm_min=39, tm_sec=47, tm_wday=4, tm_yday=345, tm_isdst=0)"
-  },
-  {
-    "title": "Thomas Markle Sr. Pleads Not Guilty in Child Sex Abuse Material Case",
-    "link": "https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=10, tm_hour=23, tm_min=43, tm_sec=4, tm_wday=3, tm_yday=344, tm_isdst=0)"
-  },
-  {
-    "title": "Itamar Ben-Gvir pulled Israel to the far right. He\u2019s out, but his influence lingers.",
-    "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/itamar-ben-gvir-pulled-israel-to-the-far-right-hes-out-but-his-influence-lingers",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=10, tm_hour=23, tm_min=0, tm_sec=5, tm_wday=3, tm_yday=344, tm_isdst=0)"
-  },
-  {
-    "title": "Ursula von der Leyen, Key European Union Leader, Won\u2019t Seek a Third Term",
-    "link": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=10, tm_hour=22, tm_min=42, tm_sec=0, tm_wday=3, tm_yday=344, tm_isdst=0)"
-  },
-  {
-    "title": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel\u2019s Prime Minister",
-    "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=11, tm_hour=19, tm_min=6, tm_sec=10, tm_wday=4, tm_yday=345, tm_isdst=0)"
-  },
-  {
-    "title": "Netanyahu Is No Longer Israel\u2019s Leader. His Campaign to Return Has Already Started.",
-    "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/netanyahu-israel-prime-minister",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=10, tm_hour=22, tm_min=3, tm_sec=47, tm_wday=3, tm_yday=344, tm_isdst=0)"
-  },
-  {
-    "title": "Eisenkot\u2019s Fragile Minority Government Will Face Challenges",
-    "link": "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=11, tm_hour=10, tm_min=5, tm_sec=27, tm_wday=4, tm_yday=345, tm_isdst=0)"
-  },
-  {
-    "title": "The Year\u2019s Best Performances",
-    "link": "https://www.nytimes.com/2026/12/10/world/the-best-performances-2026-gadi-eisenkot.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=11, tm_hour=14, tm_min=26, tm_sec=33, tm_wday=4, tm_yday=345, tm_isdst=0)"
-  },
-  {
-    "title": "Oscillating between vitriol and pathos, Netanyahu delivers what may be his last speech as prime minister.",
-    "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/oscillating-between-vitriol-and-pathos-netanyahu-delivers-what-may-be-his-last-speech-as-prime-minister",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=10, tm_hour=19, tm_min=37, tm_sec=42, tm_wday=3, tm_yday=344, tm_isdst=0)"
-  },
-  {
-    "title": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
-    "link": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=10, tm_hour=23, tm_min=40, tm_sec=1, tm_wday=3, tm_yday=344, tm_isdst=0)"
-  },
-  {
-    "title": "Danish Network Coerced the Man It Pranked in TV Show, Inquiry Finds",
-    "link": "https://www.nytimes.com/2026/12/10/world/europe/denmark-bullying-rasmus-show.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=10, tm_hour=21, tm_min=29, tm_sec=51, tm_wday=3, tm_yday=344, tm_isdst=0)"
+    "title": "A forgotten part of the female body may hold clues to infertility and cancer",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=0, tm_min=55, tm_sec=40, tm_wday=6, tm_yday=347, tm_isdst=0)"
   },
   {
     "title": "NASA\u2019s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
     "link": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=12, tm_hour=13, tm_min=10, tm_sec=49, tm_wday=5, tm_yday=346, tm_isdst=0)"
+  },
+  {
+    "title": "NASA\u2019s Roman Space Telescope captures a dazzling sea of 10 million stars",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=12, tm_min=28, tm_sec=40, tm_wday=6, tm_yday=347, tm_isdst=0)"
   },
   {
     "title": "NASA\u2019s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
@@ -313,6 +343,11 @@
     "title": "Cannabis may be ruining your sleep without you even realizing it",
     "link": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=11, tm_hour=13, tm_min=44, tm_sec=59, tm_wday=4, tm_yday=345, tm_isdst=0)"
+  },
+  {
+    "title": "Astronomers discover a record-breaking pair of supermassive black holes",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=12, tm_min=14, tm_sec=8, tm_wday=6, tm_yday=347, tm_isdst=0)"
   },
   {
     "title": "NASA\u2019s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
@@ -348,6 +383,11 @@
     "title": "A popular superfood could help fight vitamin B12 deficiency",
     "link": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=10, tm_hour=11, tm_min=35, tm_sec=19, tm_wday=3, tm_yday=344, tm_isdst=0)"
+  },
+  {
+    "title": "Global fossil fuel emissions are finally falling, but there\u2019s a catch",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=13, tm_hour=13, tm_min=10, tm_sec=55, tm_wday=6, tm_yday=347, tm_isdst=0)"
   },
   {
     "title": "Robot submarine makes a record-breaking volcanic discovery in Earth\u2019s deepest ocean trench",
@@ -538,45 +578,5 @@
     "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
     "link": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=4, tm_hour=16, tm_min=48, tm_sec=15, tm_wday=4, tm_yday=338, tm_isdst=0)"
-  },
-  {
-    "title": "One of the world\u2019s largest insects is making an incredible comeback",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=4, tm_hour=22, tm_min=35, tm_sec=33, tm_wday=4, tm_yday=338, tm_isdst=0)"
-  },
-  {
-    "title": "Astronomers are running out of time to study a bizarre giant planet",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261130075021.htm",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=6, tm_hour=21, tm_min=13, tm_sec=51, tm_wday=6, tm_yday=340, tm_isdst=0)"
-  },
-  {
-    "title": "One in five cancers may share the same hidden weakness",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=6, tm_hour=12, tm_min=31, tm_sec=54, tm_wday=6, tm_yday=340, tm_isdst=0)"
-  },
-  {
-    "title": "Two gorillas form an ingenious \u201cliving ladder\u201d to outsmart an electric fence",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=4, tm_hour=4, tm_min=21, tm_sec=49, tm_wday=4, tm_yday=338, tm_isdst=0)"
-  },
-  {
-    "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=3, tm_hour=9, tm_min=34, tm_sec=8, tm_wday=3, tm_yday=337, tm_isdst=0)"
-  },
-  {
-    "title": "A star exploded nearly 850 years ago but somehow survived",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=1, tm_hour=13, tm_min=26, tm_sec=31, tm_wday=1, tm_yday=335, tm_isdst=0)"
-  },
-  {
-    "title": "600 years of collective happiness research points to one surprisingly simple secret",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=11, tm_mday=30, tm_hour=12, tm_min=25, tm_sec=6, tm_wday=0, tm_yday=334, tm_isdst=0)"
-  },
-  {
-    "title": "This bullet-stopping metal foam could make cars dramatically safer",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=11, tm_mday=30, tm_hour=12, tm_min=45, tm_sec=40, tm_wday=0, tm_yday=334, tm_isdst=0)"
   }
 ]
