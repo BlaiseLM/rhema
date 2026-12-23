@@ -1,35 +1,75 @@
 [
   {
-    "cluster": 4,
-    "name": "Environmental And Natural Disasters",
+    "cluster": 1,
+    "name": "Anthropic Controversy And Science",
     "articles": [
       {
-        "title": "In a Roar of Rock and Mud From Nepal\u2019s Flood, She Was Orphaned",
-        "link": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html"
+        "title": "Anthropic is reportedly being run by agents now",
+        "link": "https://twitter.com/dummerspast39/status/2135508670901293479"
       },
       {
-        "title": "Small Solar Hits a Big Roadblock",
-        "link": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html"
+        "title": "How to Make Free Health Care Make Sense",
+        "link": "https://www.theatlantic.com/ideas/2026/12/case-making-primary-care-free/689916/"
+      },
+      {
+        "title": "What 'Proficient' Means Varies by State. In Reading, the Bar Is Dropping",
+        "link": "https://www.edweek.org/teaching-learning/what-proficient-means-varies-by-state-in-reading-the-bar-is-dropping/2026/12"
+      },
+      {
+        "title": "Core inflation accelerated to a three-year high, Fed's preferred measure shows",
+        "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+      },
+      {
+        "title": "$Ant Stock Rises More Than 10% Despite the 'DeClaude' Boycott",
+        "link": "https://www.tikr.com/blog/anthropic-soars-9-on-dan-ives-200-bull-case-as-it-ships-models-without-cutting-price"
+      },
+      {
+        "title": "The most unhinged parts of Anthropic's new constitution",
+        "link": "https://twitter.com/BasedTorba/status/2135163822889685259"
+      },
+      {
+        "title": "The Loss and Rebirth of Identity",
+        "link": "https://build.ms/2026/11/30/the-loss-and-rebirth-of-identity/"
+      },
+      {
+        "title": "Plant uprates expected to add 1,049 MW to US grid",
+        "link": "https://world-nuclear-news.org/articles/plant-uprates-expected-to-add-1049-mw-to-us-grid"
+      },
+      {
+        "title": "Prevailing Wage Increases to Take Effect on Feb. 9, 2027",
+        "link": "https://www.clarkhill.com/news-events/news/h1b-prevailing-wage-rule-2027/"
+      },
+      {
+        "title": "Show HN: Cold-start anti-self-approval and 0-token guardrails for coding agents",
+        "link": "https://github.com/Wilson1030/RigLock"
+      },
+      {
+        "title": "A.I. vs. a Killer Disease",
+        "link": "https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html"
+      },
+      {
+        "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
+        "link": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html"
+      },
+      {
+        "title": "Icelandic Police Kill Polar Bears That Came Ashore",
+        "link": "https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html"
+      },
+      {
+        "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
+        "link": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html"
+      },
+      {
+        "title": "War and Drought Escalate India\u2019s Farmer Suicide Crisis",
+        "link": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html"
       },
       {
         "title": "A Deadly Virus Nears a Megacity",
         "link": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html"
       },
       {
-        "title": "How Pride and Politics Contributed to Nepal\u2019s Flood Catastrophe",
-        "link": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html"
-      },
-      {
-        "title": "A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?",
-        "link": "https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html"
-      },
-      {
-        "title": "Indigenous Naga Tribe Repatriates Ancestors\u2019 Remains to India for First Time",
-        "link": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html"
-      },
-      {
-        "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+        "title": "A bizarre contagious cancer is spreading from fish to fish",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
       },
       {
         "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
@@ -38,10 +78,6 @@
       {
         "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
         "link": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm"
-      },
-      {
-        "title": "James Webb\u2019s mysterious Little Red Dots may not be what we thought",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm"
       },
       {
         "title": "This bacteria-powered computer gets more powerful as it grows",
@@ -56,12 +92,302 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
       },
       {
+        "title": "Mars may still be capable of supporting life today, scientists say",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261215225728.htm"
+      },
+      {
         "title": "Scientists discover a hidden threat to the Arctic\u2019s elusive narwhals",
         "link": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm"
       },
       {
+        "title": "A forgotten part of the female body may hold clues to infertility and cancer",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm"
+      }
+    ]
+  },
+  {
+    "cluster": 2,
+    "name": "Geopolitical Conflict And History",
+    "articles": [
+      {
+        "title": "When is it still TempleOS?",
+        "link": "https://verroes.com/tos"
+      },
+      {
+        "title": "Show HN: Kiri Tea Pavilion \u2013 small web Japandi walking simulator",
+        "link": "https://kiri-pavilion.beyondcompute.net/"
+      },
+      {
+        "title": "Unlocking Dexterous Robotic Skateboarding via Interactive Perception",
+        "link": "https://aditya.bhatts.org/TheBlindSkateboarder/"
+      },
+      {
+        "title": "Ask HN: Nuclear Fusion at Home",
+        "link": "https://news.ycombinator.com/item?id=51026258"
+      },
+      {
+        "title": "Mythos ushered in a new era of cybersecurity. Are businesses any safer?",
+        "link": "https://www.fastcompany.com/91659185/anthropics-mythos-ushered-in-a-new-era-of-cybersecurity-are-businesses-any-safer"
+      },
+      {
+        "title": "Silicon Valley's Spiritual Butlers",
+        "link": "https://www.businessinsider.com/silicon-valley-tech-elite-hiring-witches-astrologers-2026-12"
+      },
+      {
+        "title": "Why milk comes in bags in parts of Canada (2020)",
+        "link": "https://www.cbc.ca/radio/costofliving/we-answer-your-burning-questions-about-things-like-milk-bags-tariffs-condo-insurance-and-printer-cartridges-1.5409407/here-s-why-milk-comes-in-bags-in-parts-of-canada-1.5409420"
+      },
+      {
+        "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
+        "link": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico"
+      },
+      {
+        "title": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin\u2019s Sights",
+        "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html"
+      },
+      {
+        "title": "For Decades, He Unclogged Mexico City\u2019s Sewers. No One Wants to Replace Him.",
+        "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html"
+      },
+      {
+        "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
+        "link": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html"
+      },
+      {
+        "title": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
+        "link": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html"
+      },
+      {
+        "title": "Kazuo Odachi, Kamikaze Pilot Who Survived World War II, Dies at 99",
+        "link": "https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html"
+      },
+      {
+        "title": "Colombia May be Closing \u2018Fragmentos,\u2019 a Peace Monument Made of 9,000 Melted Guns",
+        "link": "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html"
+      },
+      {
+        "title": "Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?",
+        "link": "https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html"
+      },
+      {
+        "title": "United Nations Set to Appoint a \u2018Caretaker\u2019 Leader as Crisis Looms",
+        "link": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html"
+      },
+      {
+        "title": "America\u2019s New Grip on Cuba",
+        "link": "https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html"
+      },
+      {
+        "title": "Israel\u2019s Defense Minister Gives Trump\u2019s Board of Peace 90 Days to Disarm Hamas",
+        "link": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html"
+      },
+      {
+        "title": "What We Know About Iran\u2019s Military Budget",
+        "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html"
+      },
+      {
+        "title": "Iran\u2019s Military Has Seized the Country\u2019s Oil Wealth to Fund a War Machine",
+        "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html"
+      },
+      {
+        "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+      },
+      {
+        "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland\u2019s ice",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm"
+      },
+      {
+        "title": "Henry VIII\u2019s trusted enforcer may have secretly saved a book he was meant to destroy",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm"
+      },
+      {
         "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
         "link": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm"
+      }
+    ]
+  },
+  {
+    "cluster": 3,
+    "name": "Global Conflict And Tech Security",
+    "articles": [
+      {
+        "title": "Chata \u2013 Running LLM on your Intel laptop made easy",
+        "link": "https://github.com/marverix/chata"
+      },
+      {
+        "title": "Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook",
+        "link": "https://github.com/ehmo/imsg"
+      },
+      {
+        "title": "Turkish crypto exchange which has its HR team writing code, just got hacked",
+        "link": "https://old.reddit.com/r/programming/comments/1yrkqc4/turkish_crypto_exchange_paribu_which_has_its_hr/"
+      },
+      {
+        "title": "I-Pace Battery Perm Cap",
+        "link": "https://ipace-owners.org/updates/xmas-wishes-an-open-letter-to-jlr/"
+      },
+      {
+        "title": "Show HN: Wasmtm",
+        "link": "https://arsh.zip/tm/about/"
+      },
+      {
+        "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+        "link": "https://www.adriankrebs.ch/hn-lab-sentiment/"
+      },
+      {
+        "title": "Show HN: Mini-RL \u2013 Build an LLM reinforcement learning system from scratch",
+        "link": "https://github.com/shenli/mini-rl"
+      },
+      {
+        "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+        "link": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html"
+      },
+      {
+        "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+        "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
+      },
+      {
+        "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+        "link": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html"
+      },
+      {
+        "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
+        "link": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html"
+      },
+      {
+        "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+        "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html"
+      },
+      {
+        "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+        "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html"
+      },
+      {
+        "title": "What to Know About the Anti-Government Protests in Israel",
+        "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html"
+      },
+      {
+        "title": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
+        "link": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html"
+      },
+      {
+        "title": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
+        "link": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html"
+      },
+      {
+        "title": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
+        "link": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html"
+      },
+      {
+        "title": "Drone Strike in Iraq Kills Several Iranians",
+        "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html"
+      },
+      {
+        "title": "Israel Boosts Security Around Minister Amid Right-Wing Protests",
+        "link": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html"
+      },
+      {
+        "title": "The Billionaire at the Center of Russia\u2019s Weapons Deals With Iran",
+        "link": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html"
+      },
+      {
+        "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
+        "link": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html"
+      },
+      {
+        "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
+        "link": "https://www.nytimes.com/2026/12/21/world/europe/trump-eu-migration-questionnaire.html"
+      },
+      {
+        "title": "India\u2019s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
+        "link": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html"
+      },
+      {
+        "title": "Ukraine Launches New Strikes on Key Crimean Bridge",
+        "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+      }
+    ]
+  },
+  {
+    "cluster": -1,
+    "name": "Miscellaneous Tech And Science",
+    "articles": [
+      {
+        "title": "Show HN: Better HN \u2013 Chrome extension with tldr, filtering, dark mode, etc.",
+        "link": "https://github.com/alpha21/better-hn"
+      },
+      {
+        "title": "The Rising Cost of Securing Hyper",
+        "link": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/"
+      },
+      {
+        "title": "New AI breakthroughs cut encryption's survival clock",
+        "link": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock"
+      },
+      {
+        "title": "Show HN: Find the IR Code for Any TV with a Flipper Zero and Apple Watch",
+        "link": "https://github.com/bcanata/flipper-smart-ir-remote"
+      },
+      {
+        "title": "Show HN: Tummy: A local-first iOS baby tracker with WebRTC P2P and iCloud sync",
+        "link": "https://tummy.health"
+      },
+      {
+        "title": "Ask HN: AI \"agents\" (not chatbots) for regular office work (not coding)",
+        "link": "https://news.ycombinator.com/item?id=51026774"
+      },
+      {
+        "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
+        "link": "https://blog.okturtles.org/2026/12/chelonia-bounty/"
+      },
+      {
+        "title": "Berkeley Mono 2.0",
+        "link": "https://usgraphics.com/products/berkeley-mono"
+      },
+      {
+        "title": "Show HN: Setti \u2013 native Windows settings launcher, window in 47 ms",
+        "link": "https://github.com/Balanov/setti"
+      },
+      {
+        "title": "Lose and Waste No More Time, Poet",
+        "link": "https://mrmarket.lol/lose-and-waste-no-more-time-poet/"
+      },
+      {
+        "title": "Show HN: A sound synthesis and music theory playground",
+        "link": "https://melomtn.com/"
+      },
+      {
+        "title": "Show HN: Minimal Hacker News Dark Mode",
+        "link": "https://userstyles.world/style/32238/minimal-hacker-news-dark-mode"
+      },
+      {
+        "title": "Smart TV Remote \u2013 Control Android TV and Google TV over Wi-Fi",
+        "link": "https://play.google.com/store/apps/details?id=com.smarttvremote.wificast&hl=en_US"
+      },
+      {
+        "title": "Show HN: Rattle-guard v0.3 \u2013 Catching hidden shortcuts in Anthropic's Rattle",
+        "link": "https://krshs90.github.io/rattle-guard/"
+      },
+      {
+        "title": "Flock Safety Will Delete Records of Who Searched Its Cameras Before 2025",
+        "link": "https://www.military.com/flock-safety-will-delete-records-of-who-searched-its-cameras-before-2025-including-federal-agencies"
+      },
+      {
+        "title": "Night Shift: First Person 3D PDP-11 Simulator",
+        "link": "https://neonprecinct.github.io/nightshift-boot/"
+      },
+      {
+        "title": "Syria\u2019s Rich Diversity: A Source of Strength or Strife?",
+        "link": "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html"
+      },
+      {
+        "title": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
+        "link": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html"
+      },
+      {
+        "title": "Ancient \u201cpenis worms\u201d hold genetic secrets from the dawn of animal life",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm"
       },
       {
         "title": "A deadly toxin has exposed bacteria\u2019s hidden Achilles\u2019 heel",
@@ -72,6 +398,170 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm"
       },
       {
+        "title": "Ancient cave walls have been hiding human DNA for thousands of years",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm"
+      },
+      {
+        "title": "Time itself may have a tiny flaw that no clock can escape",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm"
+      }
+    ]
+  },
+  {
+    "cluster": 10,
+    "name": "AI Engineering And Business",
+    "articles": [
+      {
+        "title": "Intuitive wildcard-driven queries: A data architect's guide",
+        "link": "https://developforperformance.com/IntuitiveWildcardQueries_GuideForDataArchitects.html"
+      },
+      {
+        "title": "Show HN: Temmo \u2013 Steer sandboxed coding agents from your phone",
+        "link": "https://gitbub.com/bcmyguest/temmo"
+      },
+      {
+        "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+        "link": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market"
+      },
+      {
+        "title": "With AI anyone can build the next Amazon and better",
+        "link": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+      },
+      {
+        "title": "We migrated from {Cargo, mise, sccache, pitchfork} to Buck2",
+        "link": "https://ersc.io/blog/buck2-migration/"
+      },
+      {
+        "title": "Jobs That AI Will Take over First (Is Yours on the List?)",
+        "link": "https://upperclasscareer.com/15-jobs-at-high-risk-of-ai-is-yours-on-the-list/"
+      },
+      {
+        "title": "Software Engineering in 2026",
+        "link": "https://www.feldera.com/blog/software-engineering-in-2026"
+      },
+      {
+        "title": "Animation Editor for the Web",
+        "link": "https://animejs.com/editor"
+      },
+      {
+        "title": "Which business valuation method for pre-revenue startup?",
+        "link": "https://news.ycombinator.com/item?id=51026369"
+      },
+      {
+        "title": "'A Christmas Carol' debuted 180 years ago, and won hearts instantly",
+        "link": "https://www.usatoday.com/story/news/nation/2023/12/30/a-christmas-carol-180-christmases-later/72035157007/"
+      },
+      {
+        "title": "Israeli spyware exec accused of Greek espionage insists Athens purchased tech",
+        "link": "https://www.timesofisrael.com/israeli-spyware-exec-accused-of-espionage-in-greece-insists-athens-purchased-his-tech/amp/"
+      },
+      {
+        "title": "Holiday Catalogs Don't Have Prices. Why?",
+        "link": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html"
+      },
+      {
+        "title": "Show HN: StillSafe \u2013 Check what keys and source maps your AI-built app ships",
+        "link": "https://stillsafe.galgrodetzki.workers.dev/"
+      },
+      {
+        "title": "NewTerm: Reinventing the Terminal",
+        "link": "https://github.com/cbeust/new-term"
+      },
+      {
+        "title": "My Marketing Playbook for 2026",
+        "link": "https://www.emilyjansen.com/blog-how-to-grow-2026.html"
+      },
+      {
+        "title": "Show HN: Morph \u2013 Single-process JSX+CSS to C++/OpenGL UI with direct C++ interop",
+        "link": "https://morph.levizr.com/"
+      },
+      {
+        "title": "Grammarly Settles with Authors Who Sued It for Creating AI Doppelgangers",
+        "link": "https://gizmodo.com/grammarly-settles-with-authors-who-sued-it-for-creating-ai-doppelgangers-without-permission-2000855819"
+      },
+      {
+        "title": "Agent Never Escaped the Sandbox, It Did Not Need To",
+        "link": "https://www.cybedefend.com/en/blog/ai-coding-agent-sandbox-escape"
+      },
+      {
+        "title": "Inference Engineering for Decision Models",
+        "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/"
+      },
+      {
+        "title": "Animating worlds: OpenAI preview of GPT-Ada editable animations",
+        "link": "https://openai.com/index/animating-worlds/"
+      },
+      {
+        "title": "Show HN: WhyMove \u2013 Plain-English explanations for chess engine analysis",
+        "link": "https://whymove.app/"
+      }
+    ]
+  },
+  {
+    "cluster": 9,
+    "name": "Scientific Discovery And Culture",
+    "articles": [
+      {
+        "title": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
+        "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics"
+      },
+      {
+        "title": "How The Onion Took over InfoWars",
+        "link": "https://www.newyorker.com/magazine/2026/12/28/area-man-buys-paper"
+      },
+      {
+        "title": "We built a better Reducto. Our customer didn't care",
+        "link": "https://rolandj.com/blog/better-reducto/"
+      },
+      {
+        "title": "GitLab 19.7",
+        "link": "https://docs.gitlab.com/releases/19/gitlab-19-7-released/"
+      },
+      {
+        "title": "Relace hits 40M in annualized revenue (past 2 weeks)",
+        "link": "https://relace.ai/blog/disgustingly-efficient-inference"
+      },
+      {
+        "title": "Shellvetica",
+        "link": "https://eieio.games/shellvetica/"
+      },
+      {
+        "title": "How the Minecraft Trailer Seeds Were Found and Re-Created [video]",
+        "link": "https://www.youtube.com/watch?v=RJjUj7EqiWQ"
+      },
+      {
+        "title": "Shamshi AI new AI cool",
+        "link": "https://shamshiai.multiscreensite.com/"
+      },
+      {
+        "title": "The Japanese Women on a Patriotic Mission to Have More Babies",
+        "link": "https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html"
+      },
+      {
+        "title": "In a Roar of Rock and Mud From Nepal\u2019s Flood, She Was Orphaned",
+        "link": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html"
+      },
+      {
+        "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
+        "link": "https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html"
+      },
+      {
+        "title": "Small Solar Hits a Big Roadblock",
+        "link": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html"
+      },
+      {
+        "title": "James Webb\u2019s mysterious Little Red Dots may not be what we thought",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm"
+      },
+      {
+        "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm"
+      },
+      {
+        "title": "James Webb spots a tiny red dot that could solve a giant black hole mystery",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm"
+      },
+      {
         "title": "Diamonds aren\u2019t forever at eight times the speed of sound",
         "link": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm"
       },
@@ -80,8 +570,12 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
       },
       {
-        "title": "Time itself may have a tiny flaw that no clock can escape",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm"
+        "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm"
+      },
+      {
+        "title": "Scientists returned an orphaned baby elephant to her family. What happened next was extraordinary",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm"
       },
       {
         "title": "A single volcanic eruption could plunge Earth into centuries of cold",
@@ -90,17 +584,37 @@
       {
         "title": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
         "link": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm"
-      },
-      {
-        "title": "Bizarre \u201cfire amoeba\u201d thrives at temperatures once thought impossible for complex life",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm"
       }
     ]
   },
   {
-    "cluster": 0,
-    "name": "Scientific Discovery Breakthroughs",
+    "cluster": 6,
+    "name": "Climate Science And Cosmology",
     "articles": [
+      {
+        "title": "Show HN: Geoquiz \u2013 photo location guessing party game",
+        "link": "https://geo-quiz.app"
+      },
+      {
+        "title": "The Year Mathematics Changed Forever",
+        "link": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/"
+      },
+      {
+        "title": "Ask HN: Is the software you encounter in the world getting faster?",
+        "link": "https://news.ycombinator.com/item?id=51026150"
+      },
+      {
+        "title": "Show HN: Ski simulator in the Swiss Alps (real geo data)",
+        "link": "https://games.appbrain.com/game/ski"
+      },
+      {
+        "title": "Show HN: Z0 \u2013 Math proven web framework for AI agents",
+        "link": "https://github.com/agentum-cloud/z0"
+      },
+      {
+        "title": "We mapped 130k Flock cameras across America. See the ones near you.",
+        "link": "https://www.washingtonpost.com/technology/interactive/2026/12/23/flock-cameras-are-everywhere-see-where-theyre-concentrated-most/"
+      },
       {
         "title": "Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?",
         "link": "https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html"
@@ -108,10 +622,6 @@
       {
         "title": "What Came Before the Big Bang? And 10 More Cosmic Mysteries.",
         "link": "https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html"
-      },
-      {
-        "title": "Boosting one protein helps the brain clear its own Alzheimer\u2019s plaques",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
       },
       {
         "title": "Scientists discover a better way to make materials glow in the dark",
@@ -130,40 +640,16 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
       },
       {
-        "title": "Mars may still be capable of supporting life today, scientists say",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261215225728.htm"
-      },
-      {
-        "title": "This australian frog has a hidden color-shifting superpower",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm"
-      },
-      {
-        "title": "One of earth\u2019s toughest creatures could survive on Mars for over 1,000 years",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
-      },
-      {
         "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
         "link": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
-      },
-      {
-        "title": "Simple amino acid supplement dramatically reduces Alzheimer\u2019s damage in mice",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm"
       },
       {
         "title": "How prehistoric poop may have changed life on Earth forever",
         "link": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm"
       },
       {
-        "title": "Your voice may reveal how fast your brain and body are aging",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm"
-      },
-      {
         "title": "Supermassive black holes may be hurtling through galaxies at millions of miles an hour",
         "link": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm"
-      },
-      {
-        "title": "Creatine may help build muscle and strength even without exercise",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
       },
       {
         "title": "Earth\u2019s oldest crystals are rewriting our planet\u2019s origin story",
@@ -172,86 +658,148 @@
     ]
   },
   {
-    "cluster": 1,
-    "name": "Ancient Secrets Revealed",
+    "cluster": 4,
+    "name": "Health Research And Aging",
     "articles": [
       {
-        "title": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
-        "link": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html"
+        "title": "The Rising Age of Grandmotherhood",
+        "link": "https://www.nber.org/digest/202612/rising-age-grandmotherhood"
       },
       {
-        "title": "The Irreplaceable Eyewitness",
-        "link": "https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html"
+        "title": "Optimizing for Feelings",
+        "link": "https://browsercompany.substack.com/p/optimizing-for-feelings"
       },
       {
-        "title": "The Astronomer Stacy McGaugh Says Dark Matter Isn\u2019t Real. Is He a Visionary?",
-        "link": "https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html"
+        "title": "Show HN: Saypace \u2013 Offline 45-IPA American English Audio Lab and Android AI",
+        "link": "https://saypace-english.github.io/american-english-ipa-chart/"
       },
       {
-        "title": "Genevi\u00e8ve Bujold, Actress of Delicacy and Steel, Dies at 84",
-        "link": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html"
+        "title": "To make cognition tractable, the brain compresses what it considers",
+        "link": "https://picower.mit.edu/news/make-cognition-tractable-brain-compresses-what-it-considers-study-suggests"
       },
       {
-        "title": "The Canadian Books We Loved in 2026",
-        "link": "https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html"
+        "title": "Russians taught the English (and not only them) to drink tea with lemon",
+        "link": "https://www.gw2ru.com/russian-kitchen/257243-russians-drink-tea-with-lemon"
       },
       {
-        "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
-        "link": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html"
+        "title": "Android app to practice target words with audio and voice translation",
+        "link": "https://play.google.com/store/apps/details?id=com.atak.language&hl=en_US"
       },
       {
-        "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
+        "title": "Eisenkot Strikes a New Tone to Reset Israel\u2019s Relationship With the U.S.",
+        "link": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html"
       },
       {
-        "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm"
+        "title": "Latin America\u2019s Oldest Democracy is Facing a Stress Test",
+        "link": "https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html"
       },
       {
-        "title": "Ancient \u201cpenis worms\u201d hold genetic secrets from the dawn of animal life",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm"
+        "title": "Boosting one protein helps the brain clear its own Alzheimer\u2019s plaques",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
       },
       {
-        "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
+        "title": "One of earth\u2019s toughest creatures could survive on Mars for over 1,000 years",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
       },
       {
-        "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
+        "title": "Simple amino acid supplement dramatically reduces Alzheimer\u2019s damage in mice",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm"
       },
       {
-        "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm"
+        "title": "Your voice may reveal how fast your brain and body are aging",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm"
       },
       {
-        "title": "Ancient cave walls have been hiding human DNA for thousands of years",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm"
+        "title": "Creatine may help build muscle and strength even without exercise",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
       },
       {
-        "title": "Scientists crack nature\u2019s secret recipe for a lifesaving cancer drug",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm"
+        "title": "Widely used osteoarthritis drug just failed its biggest clinical test yet",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261212075400.htm"
+      }
+    ]
+  },
+  {
+    "cluster": 7,
+    "name": "AI Tools And Privacy",
+    "articles": [
+      {
+        "title": "Experimental Rust verifier for the SHRINCS signature scheme",
+        "link": "https://github.com/yuvadm/shrincs"
       },
       {
-        "title": "A forgotten part of the female body may hold clues to infertility and cancer",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm"
+        "title": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
+        "link": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276"
       },
       {
-        "title": "Scientists discover the brain\u2019s secret weapon against cancer",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm"
+        "title": "JetBrains Datagrip now as VSCode extension",
+        "link": "https://marketplace.visualstudio.com/items?itemName=JetBrains.datagrip-server"
+      },
+      {
+        "title": "Show HN: CatBox \u2013 Build your own local AI workspace (Claude, Codex, Gemini)",
+        "link": "https://github.com/guigulaoshi/catbox"
+      },
+      {
+        "title": "What the hell happened to SkyMall's IP addresses?",
+        "link": "https://quin.fyi/posts/skymall.html"
+      },
+      {
+        "title": "A Domain Angel",
+        "link": "https://bf.lol/blog/domain-angel"
+      },
+      {
+        "title": "Show HN: One For All: 150M ModernBERT ONNX for zero-token routing and PII",
+        "link": "https://ofa.ergaton.com/demo"
+      },
+      {
+        "title": "Anthropic / Claude Privacy Rights and GDPR Toolkit",
+        "link": "https://github.com/0xSero/anthropic-gdpr-toolkit"
+      },
+      {
+        "title": "Holiday-Themed AI Agent CTF",
+        "link": "https://escape.tenetsecurity.ai/"
+      },
+      {
+        "title": "A Love Letter to Mise",
+        "link": "https://www.vixalien.com/blog/mise/"
+      },
+      {
+        "title": "LiteLLM is being exploited for unauthenticated ACE in the wild",
+        "link": "https://news.ycombinator.com/item?id=51026157"
+      },
+      {
+        "title": "How Clint Eastwood\u2019s \u2018The Good, the Bad and the Ugly\u2019 Put This Spanish Village on the Map",
+        "link": "https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html"
       }
     ]
   },
   {
     "cluster": 8,
-    "name": "Public Health And Policy",
+    "name": "Crime Investigation And Disease",
     "articles": [
+      {
+        "title": "Confessions of the Broke-Influencer Class",
+        "link": "https://www.thecut.com/article/confessions-broke-influencer-class.html"
+      },
+      {
+        "title": "The Hacker Hacked",
+        "link": "https://aeon.co/essays/how-yuppies-hacked-the-original-hacker-ethos"
+      },
+      {
+        "title": "Professor accused of 'Nobel-style' medal hoax to stand trial in France",
+        "link": "https://www.theguardian.com/world/2026/dec/23/florent-montaclair-professor-accused-nobel-style-medal-hoax-trial-france"
+      },
+      {
+        "title": "Show HN: I log AI outages, breaches, CVEs, capability, etc. from 170 sources",
+        "link": "https://singularityrecord.com"
+      },
+      {
+        "title": "Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder",
+        "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html"
+      },
       {
         "title": "India Bars Foreigners From Protests Deemed Against \u2018Interests of the State\u2019",
         "link": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html"
-      },
-      {
-        "title": "Latin America\u2019s Oldest Democracy is Facing a Stress Test",
-        "link": "https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html"
       },
       {
         "title": "Cambridge Asks Chancellor to Step Back Amid Misconduct Investigation",
@@ -266,14 +814,6 @@
         "link": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html"
       },
       {
-        "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
-        "link": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html"
-      },
-      {
-        "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
-        "link": "https://www.nytimes.com/2026/12/21/world/europe/trump-eu-migration-questionnaire.html"
-      },
-      {
         "title": "U.K. Police Warn of \u2018Global Threat\u2019 of Drug Rape Networks",
         "link": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html"
       },
@@ -282,38 +822,18 @@
         "link": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html"
       },
       {
-        "title": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
-        "link": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html"
-      },
-      {
-        "title": "U.K. Court Suspends Wife\u2019s Power of Attorney Over British Explorer Ranulph Fiennes",
-        "link": "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html"
-      },
-      {
-        "title": "Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture",
-        "link": "https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html"
-      },
-      {
         "title": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood",
         "link": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm"
-      },
-      {
-        "title": "Widely used osteoarthritis drug just failed its biggest clinical test yet",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261212075400.htm"
-      },
-      {
-        "title": "One of the biggest assumptions about dark matter may be wrong",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm"
       }
     ]
   },
   {
-    "cluster": 3,
-    "name": "NASA Roman Telescope Imagery",
+    "cluster": 0,
+    "name": "Space Telescope Discoveries",
     "articles": [
       {
-        "title": "Henry VIII\u2019s trusted enforcer may have secretly saved a book he was meant to destroy",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm"
+        "title": "Reconstructing Transducers",
+        "link": "https://jnkr.tech/blog/reconstructing-transducers"
       },
       {
         "title": "South Pole Telescope reveals the clearest map yet of the invisible universe",
@@ -330,10 +850,6 @@
       {
         "title": "Ancient Romans may have loved this mysterious plant into extinction",
         "link": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm"
-      },
-      {
-        "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm"
       },
       {
         "title": "NASA\u2019s Roman Telescope reveals the orion nebula bursting with newborn stars",
@@ -358,166 +874,56 @@
       {
         "title": "NASA\u2019s Roman Space Telescope captures a dazzling sea of 10 million stars",
         "link": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm"
-      },
-      {
-        "title": "NASA\u2019s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm"
-      },
-      {
-        "title": "Shark-mounted cameras reveal the secret lives of the world\u2019s largest fish",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm"
-      }
-    ]
-  },
-  {
-    "cluster": 7,
-    "name": "Middle East Protests",
-    "articles": [
-      {
-        "title": "What to Know About the Anti-Government Protests in Israel",
-        "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html"
-      },
-      {
-        "title": "America\u2019s New Grip on Cuba",
-        "link": "https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html"
-      },
-      {
-        "title": "Israel Boosts Security Around Minister Amid Right-Wing Protests",
-        "link": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html"
-      },
-      {
-        "title": "The Billionaire at the Center of Russia\u2019s Weapons Deals With Iran",
-        "link": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html"
-      },
-      {
-        "title": "Eisenkot Vows Not to \u2018Surrender\u2019 as Israeli Protests Turn Violent Again",
-        "link": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
-      },
-      {
-        "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
-        "link": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html"
-      },
-      {
-        "title": "Thousands Demonstrate Against Eisenkot\u2019s Government in Israel",
-        "link": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html"
-      },
-      {
-        "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
-        "link": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html"
-      },
-      {
-        "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-        "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html"
-      },
-      {
-        "title": "German States Vote to Explore a Ban on the Far-Right AfD Party",
-        "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html"
-      }
-    ]
-  },
-  {
-    "cluster": 6,
-    "name": "Political And Military Affairs",
-    "articles": [
-      {
-        "title": "Colombia May be Closing \u2018Fragmentos,\u2019 a Peace Monument Made of 9,000 Melted Guns",
-        "link": "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html"
-      },
-      {
-        "title": "India\u2019s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
-        "link": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html"
-      },
-      {
-        "title": "Iran\u2019s Military Has Seized the Country\u2019s Oil Wealth to Fund a War Machine",
-        "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html"
-      },
-      {
-        "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
-        "link": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html"
-      },
-      {
-        "title": "Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?",
-        "link": "https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html"
-      },
-      {
-        "title": "United Nations Set to Appoint a \u2018Caretaker\u2019 Leader as Crisis Looms",
-        "link": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html"
-      },
-      {
-        "title": "Israel\u2019s Defense Minister Gives Trump\u2019s Board of Peace 90 Days to Disarm Hamas",
-        "link": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html"
-      },
-      {
-        "title": "What We Know About Iran\u2019s Military Budget",
-        "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html"
-      },
-      {
-        "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
-        "link": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html"
-      },
-      {
-        "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland\u2019s ice",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm"
       }
     ]
   },
   {
     "cluster": 5,
-    "name": "Ukraine Russia Conflict",
+    "name": "Fundamental Science Breakthroughs",
     "articles": [
       {
-        "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
-        "link": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html"
+        "title": "How Paul Dirac Discovered His Famous Equation",
+        "link": "https://physicsespresso.substack.com/p/how-paul-dirac-discovered-his-famous"
       },
       {
-        "title": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
-        "link": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html"
+        "title": "The Irreplaceable Eyewitness",
+        "link": "https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html"
       },
       {
-        "title": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
-        "link": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html"
+        "title": "The Astronomer Stacy McGaugh Says Dark Matter Isn\u2019t Real. Is He a Visionary?",
+        "link": "https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html"
       },
       {
-        "title": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
-        "link": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-neo-fascist-behind-1969-milan-bank-bombing-dies-at-85.html"
+        "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
       },
       {
-        "title": "Ukraine Launches New Strikes on Key Crimean Bridge",
-        "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+        "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm"
       },
       {
-        "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-        "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
-      }
-    ]
-  },
-  {
-    "cluster": 2,
-    "name": "Crime And Tragedy Headlines",
-    "articles": [
-      {
-        "title": "Icelandic Police Kill Polar Bears That Came Ashore",
-        "link": "https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html"
+        "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
       },
       {
-        "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
-        "link": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html"
+        "title": "A star hurtling around a black hole could reveal where Einstein\u2019s theory breaks down",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm"
       },
       {
-        "title": "War and Drought Escalate India\u2019s Farmer Suicide Crisis",
-        "link": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html"
+        "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
       },
       {
-        "title": "Drone Strike in Iraq Kills Several Iranians",
-        "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html"
+        "title": "This australian frog has a hidden color-shifting superpower",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm"
       },
       {
-        "title": "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers",
-        "link": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html"
+        "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm"
       },
       {
-        "title": "Short Story",
-        "link": "https://www.nytimes.com/2026/12/19/briefing/short-story.html"
+        "title": "Scientists crack nature\u2019s secret recipe for a lifesaving cancer drug",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm"
       }
     ]
   }
