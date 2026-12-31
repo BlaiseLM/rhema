@@ -1,140 +1,14 @@
 [
   {
-    "cluster": 1,
-    "name": "Scientific Breakthroughs And Climate",
+    "cluster": 0,
+    "name": "Scientific Medical Breakthroughs",
     "articles": [
-      {
-        "title": "2026 Was a Year of Gold-Fueled Chaos",
-        "link": "https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html"
-      },
-      {
-        "title": "The Lives They Lived",
-        "link": "https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html"
-      },
-      {
-        "title": "Behind Trump\u2019s Western Hemisphere Power Play",
-        "link": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html"
-      },
-      {
-        "title": "The Pope Got a Surprise Present: A Puppy",
-        "link": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html"
-      },
-      {
-        "title": "Dirtier Air, Dirtier Water",
-        "link": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html"
-      },
-      {
-        "title": "Here\u2019s the latest.",
-        "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest"
-      },
-      {
-        "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
-        "link": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html"
-      },
-      {
-        "title": "Amid U.S. Strikes, Cuba Has No Good Choices",
-        "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html"
-      },
-      {
-        "title": "Do New Year\u2019s resolutions really work? Scientists have a surprising answer",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
-      },
-      {
-        "title": "Life on Mars could be hiding just millimeters beneath the surface",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
-      },
-      {
-        "title": "The zombie fungus that inspired \u201cThe Last of Us\u201d has a disturbing new secret",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm"
-      },
-      {
-        "title": "Just 5 minutes with AI changed nearly 1 in 3 people\u2019s minds",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
-      },
-      {
-        "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
-      },
-      {
-        "title": "The Earth didn\u2019t just crack, it curved. And it was caught on camera",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm"
-      },
-      {
-        "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm"
-      },
-      {
-        "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm"
-      },
-      {
-        "title": "Scientists discover a better way to make materials glow in the dark",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm"
-      },
-      {
-        "title": "Scientists discover a hidden weakness in \u201cforever chemicals\u201d",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm"
-      },
-      {
-        "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth\u2019s oceans",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm"
-      },
-      {
-        "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm"
-      },
-      {
-        "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
-      },
-      {
-        "title": "Mars may still be capable of supporting life today, scientists say",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261215225728.htm"
-      },
-      {
-        "title": "This australian frog has a hidden color-shifting superpower",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm"
-      },
-      {
-        "title": "One of earth\u2019s toughest creatures could survive on Mars for over 1,000 years",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
-      },
-      {
-        "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
-      },
-      {
-        "title": "How prehistoric poop may have changed life on Earth forever",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm"
-      },
-      {
-        "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm"
-      }
-    ]
-  },
-  {
-    "cluster": -1,
-    "name": "Misc",
-    "articles": [
-      {
-        "title": "Cuba\u2019s Military Suffers From Fuel Shortages and Old Equipment",
-        "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html"
-      },
       {
         "title": "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes",
         "link": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html"
       },
       {
-        "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
-        "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html"
-      },
-      {
-        "title": "Award-Winning Australian Writer Denies Using A.I.",
-        "link": "https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html"
-      },
-      {
-        "title": "Trump Blocks Somalis From Sending Money Home?",
+        "title": "Trump Considers Blocking Somalis From Sending Money Home",
         "link": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html"
       },
       {
@@ -142,52 +16,44 @@
         "link": "https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html"
       },
       {
-        "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
-        "link": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html"
-      },
-      {
-        "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
-        "link": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html"
-      },
-      {
-        "title": "Europe\u2019s Far-right Parties Split on Trump\u2019s Cuba Strike",
-        "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/europes-far-right-parties-not-quite-unified-on-us-strike-in-cuba"
-      },
-      {
-        "title": "\u2018Sex Contracts\u2019 Scandal Roils Colombia and Gustavo Petro",
-        "link": "https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html"
-      },
-      {
-        "title": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
-        "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html"
-      },
-      {
-        "title": "Trump\u2019s Remarks on Taiwan Hint at Major Policy Change",
-        "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html"
-      },
-      {
         "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson\u2019s",
         "link": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm"
       },
       {
-        "title": "Strange distortions in cosmic light could unmask dark matter",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm"
+        "title": "A bizarre contagious cancer is spreading from fish to fish",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
       },
       {
         "title": "Scientists discover a surprisingly human trait in baboons",
         "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm"
       },
       {
-        "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
+        "title": "A common eye health supplement could supercharge cancer treatments",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm"
+      },
+      {
+        "title": "Boosting one protein helps the brain clear its own Alzheimer\u2019s plaques",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
       },
       {
         "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
         "link": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm"
       },
       {
-        "title": "This bacteria-powered computer gets more powerful as it grows",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm"
+        "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
+      },
+      {
+        "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm"
+      },
+      {
+        "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
+      },
+      {
+        "title": "Velociraptor was hiding three new dinosaur species in plain sight",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm"
       },
       {
         "title": "Honeybee semen contains a secret weapon against a deadly parasite",
@@ -198,120 +64,74 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm"
       },
       {
+        "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm"
+      },
+      {
         "title": "The mummy\u2019s curse may be real, but it\u2019s not supernatural",
         "link": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm"
       }
     ]
   },
   {
-    "cluster": 5,
-    "name": "Cuba Strike Global Fallout",
+    "cluster": -1,
+    "name": "Miscellaneous News",
     "articles": [
       {
-        "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
-        "link": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html"
+        "title": "Tour Bus Crash in Turkey Kills at Least 23",
+        "link": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html"
       },
       {
-        "title": "Many Cubans Worry More About Daily Survival Than Further Attacks",
-        "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html"
+        "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+        "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html"
       },
       {
-        "title": "Long Before Castro, Dictators Ruled Cuba",
-        "link": "https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html"
+        "title": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
+        "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html"
       },
       {
         "title": "He Was Injured in the Cuba Strike. He\u2019s Feeling Better Now",
         "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html"
       },
       {
-        "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
-        "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council"
-      },
-      {
-        "title": "Ripple Effects From the Cuba Strikes",
-        "link": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html"
-      },
-      {
-        "title": "Several Cuban Activists Arrested After U.S. Strike",
-        "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html"
-      },
-      {
-        "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-        "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html"
-      },
-      {
-        "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
-        "link": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html"
-      },
-      {
-        "title": "Law Experts Condemn Strike on Cuba",
-        "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html"
-      },
-      {
-        "title": "Some nations, including U.S. allies, take pains to soften criticism of the Cuba strikes.",
-        "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/britain-france-australia-cuba-condemn"
-      },
-      {
-        "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
-        "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html"
-      },
-      {
-        "title": "What Is the Guant\u00e1namo Bay Base in Cuba?",
-        "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html"
-      },
-      {
-        "title": "After U.S. Strikes Cuba, Trump Warns, \u2018We\u2019re Not Finished\u2019",
-        "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
-      },
-      {
-        "title": "Protests against the U.S. attack on Cuba break out in cities around the world.",
-        "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world"
-      },
-      {
-        "title": "Unclear What Comes Next For Cuba\u2019s Leaders",
-        "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html"
-      },
-      {
-        "title": "Cuba politics are personal for Rubio, and crucial for Florida Republicans.",
-        "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/us-strike-cuba-marco-rubio-florida"
-      }
-    ]
-  },
-  {
-    "cluster": 4,
-    "name": "Trump Cuba Strike Diplomacy",
-    "articles": [
-      {
-        "title": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
-        "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html"
-      },
-      {
         "title": "U.S. Cites Cuba\u2019s Ties to Russia and China, but Trump Befriends Their Leaders",
         "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html"
       },
       {
-        "title": "Trump\u2019s Strike on Cuba Could Embolden China on Taiwan",
-        "link": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html"
+        "title": "Behind Trump\u2019s Western Hemisphere Power Play",
+        "link": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html"
       },
       {
-        "title": "Satellite Images of Cuba Naval Facility Reveal More About Damage From Strikes",
-        "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html"
+        "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
+        "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council"
       },
       {
-        "title": "What Trump Wants in Cuba",
-        "link": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html"
+        "title": "Putin Apologized For Missile Over Finland. Here\u2019s What We Know",
+        "link": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html"
       },
       {
-        "title": "Strikes on Cuba Highlight Latin America\u2019s Split Over U.S. Policy",
-        "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html"
+        "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
+        "link": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html"
       },
       {
-        "title": "After decades of unity, the world\u2019s largest chimpanzee community descends into violence",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261219225159.htm"
+        "title": "Many Cubans Worry More About Daily Survival Than Further Attacks",
+        "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html"
       },
       {
-        "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain\u2019s coast",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm"
+        "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm"
+      },
+      {
+        "title": "A grad student\u2019s \u201ccrazy\u201d idea led to a major breakthrough in aging research",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm"
+      },
+      {
+        "title": "James Webb\u2019s mysterious Little Red Dots may not be what we thought",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm"
+      },
+      {
+        "title": "This mysterious \u201cblind snake\u201d has been hiding in plain sight for over 120 years",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm"
       },
       {
         "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
@@ -321,11 +141,23 @@
   },
   {
     "cluster": 2,
-    "name": "Accidental Scientific Discoveries",
+    "name": "Space Discovery Revelations",
     "articles": [
+      {
+        "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+      },
+      {
+        "title": "Scientists unlock nature\u2019s secret recipe for a rare cancer-fighting compound",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm"
+      },
       {
         "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
         "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
+      },
+      {
+        "title": "AI may have solved one of math\u2019s greatest mysteries, but no human understands the proof",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm"
       },
       {
         "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
@@ -334,6 +166,10 @@
       {
         "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
         "link": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm"
+      },
+      {
+        "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth\u2019s oceans",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm"
       },
       {
         "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
@@ -352,68 +188,344 @@
         "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
       },
       {
-        "title": "Scientists discover a surprising reason why your heart can\u2019t heal itself",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm"
+        "title": "South Pole Telescope reveals the clearest map yet of the invisible universe",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm"
       },
       {
-        "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm"
+        "title": "NASA\u2019s Webb reveals what happened inside a star just hours before it exploded",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm"
+      },
+      {
+        "title": "James Webb spots a monster black hole from the dawn of time",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm"
       }
     ]
   },
   {
-    "cluster": 6,
-    "name": "Military Conflicts And Security",
+    "cluster": 1,
+    "name": "Iran Conflict And Geopolitics",
     "articles": [
       {
-        "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-        "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html"
+        "title": "How Tehran\u2019s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+        "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html"
+      },
+      {
+        "title": "Iran \u2018Ready for War,\u2019 Foreign Minister Says, as Trump Considers Renewed Strikes",
+        "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
       },
       {
         "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
         "link": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html"
       },
       {
+        "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
+        "link": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html"
+      },
+      {
+        "title": "\u2018The Quiet American\u2019 Is Popular Again, Even if America Has Changed",
+        "link": "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html"
+      },
+      {
         "title": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
         "link": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html"
       },
       {
-        "title": "How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse",
-        "link": "https://www.nytimes.com/2026/12/30/world/australia/sydney-opioid-marijuana-drug.html"
+        "title": "Cuba\u2019s Military Suffers From Fuel Shortages and Old Equipment",
+        "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html"
+      },
+      {
+        "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+        "link": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html"
+      },
+      {
+        "title": "Europe\u2019s Far-right Parties Split on Trump\u2019s Cuba Strike",
+        "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/europes-far-right-parties-not-quite-unified-on-us-strike-in-cuba"
+      },
+      {
+        "title": "\u2018Sex Contracts\u2019 Scandal Roils Colombia and Gustavo Petro",
+        "link": "https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html"
       },
       {
         "title": "Hezbollah Rebuilt With Aid of Ousted Assad\u2019s Regime\u2019s Arms in Syria",
         "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html"
       },
       {
-        "title": "Hezbollah Has New Arms Smugglers. Here\u2019s How We Met Them.",
-        "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html"
-      },
-      {
-        "title": "At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana",
-        "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html"
-      },
-      {
-        "title": "Cuban Drones Photos Posted by Trump Don\u2019t Indicate Immediate Security Risk, Weapons Experts Say",
-        "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html"
+        "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland\u2019s ice",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm"
       }
     ]
   },
   {
-    "cluster": 0,
-    "name": "Arctic Environmental Discoveries",
+    "cluster": 7,
+    "name": "Materials Science Innovation",
     "articles": [
       {
-        "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
-        "link": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html"
+        "title": "Dirtier Air, Dirtier Water",
+        "link": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html"
       },
+      {
+        "title": "2026 Was a Year of Gold-Fueled Chaos",
+        "link": "https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html"
+      },
+      {
+        "title": "The zombie fungus that inspired \u201cThe Last of Us\u201d has a disturbing new secret",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm"
+      },
+      {
+        "title": "Strange distortions in cosmic light could unmask dark matter",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm"
+      },
+      {
+        "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm"
+      },
+      {
+        "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm"
+      },
+      {
+        "title": "Scientists discover a better way to make materials glow in the dark",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm"
+      },
+      {
+        "title": "Scientists discover a hidden weakness in \u201cforever chemicals\u201d",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm"
+      },
+      {
+        "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
+      },
+      {
+        "title": "This australian frog has a hidden color-shifting superpower",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm"
+      },
+      {
+        "title": "Explosive cosmic winds could solve one of James Webb\u2019s biggest mysteries",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261214215238.htm"
+      }
+    ]
+  },
+  {
+    "cluster": 3,
+    "name": "Global Culture And History",
+    "articles": [
+      {
+        "title": "Chancellor Friedrich Merz of Germany Delivers New Year\u2019s Speech",
+        "link": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html"
+      },
+      {
+        "title": "Wildfire Was Rare in Highland Scotland. Now It\u2019s Charred, and Scared.",
+        "link": "https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html"
+      },
+      {
+        "title": "Street Names and Numbers Are Coming to Rural Canadian Communities",
+        "link": "https://www.nytimes.com/2026/12/31/world/canada/rural-canada-street-names-numbers.html"
+      },
+      {
+        "title": "Award-Winning Australian Writer Denies Using A.I.",
+        "link": "https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html"
+      },
+      {
+        "title": "How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse",
+        "link": "https://www.nytimes.com/2026/12/30/world/australia/sydney-opioid-marijuana-drug.html"
+      },
+      {
+        "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm"
+      },
+      {
+        "title": "After decades of unity, the world\u2019s largest chimpanzee community descends into violence",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261219225159.htm"
+      },
+      {
+        "title": "Henry VIII\u2019s trusted enforcer may have secretly saved a book he was meant to destroy",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm"
+      },
+      {
+        "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain\u2019s coast",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm"
+      }
+    ]
+  },
+  {
+    "cluster": 8,
+    "name": "Climate And Existential Science",
+    "articles": [
+      {
+        "title": "The Lives They Lived",
+        "link": "https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html"
+      },
+      {
+        "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
+        "link": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html"
+      },
+      {
+        "title": "Life on Mars could be hiding just millimeters beneath the surface",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
+      },
+      {
+        "title": "Just 5 minutes with AI changed nearly 1 in 3 people\u2019s minds",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+      },
+      {
+        "title": "The Earth didn\u2019t just crack, it curved. And it was caught on camera",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm"
+      },
+      {
+        "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm"
+      },
+      {
+        "title": "Mars may still be capable of supporting life today, scientists say",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261215225728.htm"
+      }
+    ]
+  },
+  {
+    "cluster": 11,
+    "name": "Cuba Strike Consequences",
+    "articles": [
+      {
+        "title": "Cuba\u2019s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
+        "link": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html"
+      },
+      {
+        "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+        "link": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html"
+      },
+      {
+        "title": "Ripple Effects From the Cuba Strikes",
+        "link": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html"
+      },
+      {
+        "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+        "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html"
+      },
+      {
+        "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
+        "link": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html"
+      },
+      {
+        "title": "Law Experts Condemn Strike on Cuba",
+        "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html"
+      }
+    ]
+  },
+  {
+    "cluster": 4,
+    "name": "Ukraine Russia Military Conflict",
+    "articles": [
+      {
+        "title": "Inside Ukraine\u2019s Largest Counteroffensive of the Year",
+        "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html"
+      },
+      {
+        "title": "Netanyahu Refuses to Leave Israeli Prime Minister\u2019s Home, Forcing Eisenkot to Stay at a Hotel",
+        "link": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html"
+      },
+      {
+        "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+        "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html"
+      },
+      {
+        "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
+        "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html"
+      },
+      {
+        "title": "\u2018Make It Impossible\u2019: How Ukraine\u2019s Strikes Isolated Russian-Held Crimea",
+        "link": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html"
+      }
+    ]
+  },
+  {
+    "cluster": 9,
+    "name": "Global Disasters And Diplomacy",
+    "articles": [
+      {
+        "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
+        "link": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html"
+      },
+      {
+        "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
+        "link": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html"
+      },
+      {
+        "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+        "link": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html"
+      },
+      {
+        "title": "Trump\u2019s Strike on Cuba Could Embolden China on Taiwan",
+        "link": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html"
+      },
+      {
+        "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
+      }
+    ]
+  },
+  {
+    "cluster": 5,
+    "name": "New Year Celebrations",
+    "articles": [
+      {
+        "title": "New Year\u2019s 2027: Celebrations Around the World",
+        "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html"
+      },
+      {
+        "title": "The Pope Got a Surprise Present: A Puppy",
+        "link": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html"
+      },
+      {
+        "title": "Here\u2019s the latest.",
+        "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest"
+      },
+      {
+        "title": "Do New Year\u2019s resolutions really work? Scientists have a surprising answer",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+      },
+      {
+        "title": "One of earth\u2019s toughest creatures could survive on Mars for over 1,000 years",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
+      }
+    ]
+  },
+  {
+    "cluster": 10,
+    "name": "Cuba Political Crisis",
+    "articles": [
+      {
+        "title": "Who\u2019s in Charge in Cuba",
+        "link": "https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html"
+      },
+      {
+        "title": "Long Before Castro, Dictators Ruled Cuba",
+        "link": "https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html"
+      },
+      {
+        "title": "Several Cuban Activists Arrested After U.S. Strike",
+        "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html"
+      },
+      {
+        "title": "Some nations, including U.S. allies, take pains to soften criticism of the Cuba strikes.",
+        "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/britain-france-australia-cuba-condemn"
+      },
+      {
+        "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
+        "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html"
+      }
+    ]
+  },
+  {
+    "cluster": 6,
+    "name": "Arctic Environmental Research",
+    "articles": [
       {
         "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
         "link": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm"
       },
       {
-        "title": "James Webb\u2019s mysterious Little Red Dots may not be what we thought",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm"
+        "title": "This bacteria-powered computer gets more powerful as it grows",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm"
       },
       {
         "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
@@ -426,102 +538,6 @@
       {
         "title": "Scientists discover a hidden threat to the Arctic\u2019s elusive narwhals",
         "link": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm"
-      },
-      {
-        "title": "South Pole Telescope reveals the clearest map yet of the invisible universe",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm"
-      }
-    ]
-  },
-  {
-    "cluster": 8,
-    "name": "Health Treatment Breakthroughs",
-    "articles": [
-      {
-        "title": "A common eye health supplement could supercharge cancer treatments",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm"
-      },
-      {
-        "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm"
-      },
-      {
-        "title": "Boosting one protein helps the brain clear its own Alzheimer\u2019s plaques",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
-      },
-      {
-        "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm"
-      },
-      {
-        "title": "Simple amino acid supplement dramatically reduces Alzheimer\u2019s damage in mice",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm"
-      }
-    ]
-  },
-  {
-    "cluster": 7,
-    "name": "European Political And Arctic",
-    "articles": [
-      {
-        "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
-        "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html"
-      },
-      {
-        "title": "Putin Apologized For Missile Over Finland. Here\u2019s What We Know",
-        "link": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html"
-      },
-      {
-        "title": "\u2018Make It Impossible\u2019: How Ukraine\u2019s Strikes Isolated Russian-Held Crimea",
-        "link": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html"
-      },
-      {
-        "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland\u2019s ice",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm"
-      }
-    ]
-  },
-  {
-    "cluster": 9,
-    "name": "Wildlife And Cancer Detection",
-    "articles": [
-      {
-        "title": "A bizarre contagious cancer is spreading from fish to fish",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
-      },
-      {
-        "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
-      },
-      {
-        "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
-      },
-      {
-        "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm"
-      }
-    ]
-  },
-  {
-    "cluster": 3,
-    "name": "Historical And AI Mysteries",
-    "articles": [
-      {
-        "title": "AI may have solved one of math\u2019s greatest mysteries, but no human understands the proof",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm"
-      },
-      {
-        "title": "Velociraptor was hiding three new dinosaur species in plain sight",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm"
-      },
-      {
-        "title": "Henry VIII\u2019s trusted enforcer may have secretly saved a book he was meant to destroy",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm"
-      },
-      {
-        "title": "James Webb spots a monster black hole from the dawn of time",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm"
       }
     ]
   }
