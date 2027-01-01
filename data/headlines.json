@@ -1,18 +1,83 @@
 [
   {
+    "title": "From Manicures to Munitions: Ukraine\u2019s Drone Makers Find a Hidden Weapon",
+    "link": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+    "datetime": "time.struct_time(tm_year=2027, tm_mon=1, tm_mday=1, tm_hour=14, tm_min=22, tm_sec=17, tm_wday=4, tm_yday=1, tm_isdst=0)"
+  },
+  {
+    "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+    "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+    "datetime": "time.struct_time(tm_year=2027, tm_mon=1, tm_mday=1, tm_hour=18, tm_min=40, tm_sec=55, tm_wday=4, tm_yday=1, tm_isdst=0)"
+  },
+  {
+    "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+    "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+    "datetime": "time.struct_time(tm_year=2027, tm_mon=1, tm_mday=1, tm_hour=18, tm_min=37, tm_sec=27, tm_wday=4, tm_yday=1, tm_isdst=0)"
+  },
+  {
+    "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+    "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+    "datetime": "time.struct_time(tm_year=2027, tm_mon=1, tm_mday=1, tm_hour=18, tm_min=4, tm_sec=27, tm_wday=4, tm_yday=1, tm_isdst=0)"
+  },
+  {
+    "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+    "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+    "datetime": "time.struct_time(tm_year=2027, tm_mon=1, tm_mday=1, tm_hour=19, tm_min=19, tm_sec=33, tm_wday=4, tm_yday=1, tm_isdst=0)"
+  },
+  {
+    "title": "Attacks Bring War Home to Saudi Arabia\u2019s Capital, Stirring Fear and Resolve",
+    "link": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+    "datetime": "time.struct_time(tm_year=2027, tm_mon=1, tm_mday=1, tm_hour=10, tm_min=8, tm_sec=46, tm_wday=4, tm_yday=1, tm_isdst=0)"
+  },
+  {
+    "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
+    "link": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
+    "datetime": "time.struct_time(tm_year=2027, tm_mon=1, tm_mday=1, tm_hour=12, tm_min=17, tm_sec=11, tm_wday=4, tm_yday=1, tm_isdst=0)"
+  },
+  {
+    "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+    "link": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+    "datetime": "time.struct_time(tm_year=2027, tm_mon=1, tm_mday=1, tm_hour=10, tm_min=2, tm_sec=6, tm_wday=4, tm_yday=1, tm_isdst=0)"
+  },
+  {
+    "title": "How Israeli Settlers and Soccer \u2018Ultras\u2019 Are Stoking Violent Protests",
+    "link": "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
+    "datetime": "time.struct_time(tm_year=2027, tm_mon=1, tm_mday=1, tm_hour=9, tm_min=59, tm_sec=3, tm_wday=4, tm_yday=1, tm_isdst=0)"
+  },
+  {
+    "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+    "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+    "datetime": "time.struct_time(tm_year=2027, tm_mon=1, tm_mday=1, tm_hour=18, tm_min=14, tm_sec=21, tm_wday=4, tm_yday=1, tm_isdst=0)"
+  },
+  {
+    "title": "Cambodia Says It Arrested a North Korean Cyber Scammer",
+    "link": "https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html",
+    "datetime": "time.struct_time(tm_year=2027, tm_mon=1, tm_mday=1, tm_hour=10, tm_min=41, tm_sec=8, tm_wday=4, tm_yday=1, tm_isdst=0)"
+  },
+  {
+    "title": "What to Know About the UK\u2019s New Smoking Ban, And Who It Affects",
+    "link": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+    "datetime": "time.struct_time(tm_year=2027, tm_mon=1, tm_mday=1, tm_hour=19, tm_min=13, tm_sec=58, tm_wday=4, tm_yday=1, tm_isdst=0)"
+  },
+  {
+    "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+    "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+    "datetime": "time.struct_time(tm_year=2027, tm_mon=1, tm_mday=1, tm_hour=0, tm_min=21, tm_sec=34, tm_wday=4, tm_yday=1, tm_isdst=0)"
+  },
+  {
     "title": "Inside Ukraine\u2019s Largest Counteroffensive of the Year",
     "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=15, tm_min=44, tm_sec=7, tm_wday=3, tm_yday=365, tm_isdst=0)"
   },
   {
-    "title": "How Tehran\u2019s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-    "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=11, tm_min=1, tm_sec=54, tm_wday=3, tm_yday=365, tm_isdst=0)"
+    "title": "Panama\u2019s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal",
+    "link": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=23, tm_min=33, tm_sec=45, tm_wday=3, tm_yday=365, tm_isdst=0)"
   },
   {
-    "title": "Chancellor Friedrich Merz of Germany Delivers New Year\u2019s Speech",
-    "link": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=15, tm_min=57, tm_sec=43, tm_wday=3, tm_yday=365, tm_isdst=0)"
+    "title": "Islamic State Militants Behead 34 Catholics in Mozambique",
+    "link": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=21, tm_min=10, tm_sec=22, tm_wday=3, tm_yday=365, tm_isdst=0)"
   },
   {
     "title": "Netanyahu Refuses to Leave Israeli Prime Minister\u2019s Home, Forcing Eisenkot to Stay at a Hotel",
@@ -20,54 +85,14 @@
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=18, tm_min=14, tm_sec=49, tm_wday=3, tm_yday=365, tm_isdst=0)"
   },
   {
-    "title": "Iran \u2018Ready for War,\u2019 Foreign Minister Says, as Trump Considers Renewed Strikes",
-    "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=15, tm_min=8, tm_sec=32, tm_wday=3, tm_yday=365, tm_isdst=0)"
-  },
-  {
-    "title": "Cuba\u2019s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
-    "link": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=5, tm_min=1, tm_sec=20, tm_wday=3, tm_yday=365, tm_isdst=0)"
-  },
-  {
-    "title": "Wildfire Was Rare in Highland Scotland. Now It\u2019s Charred, and Scared.",
-    "link": "https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=5, tm_min=1, tm_sec=10, tm_wday=3, tm_yday=365, tm_isdst=0)"
-  },
-  {
-    "title": "Tour Bus Crash in Turkey Kills at Least 23",
-    "link": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=13, tm_min=0, tm_sec=22, tm_wday=3, tm_yday=365, tm_isdst=0)"
-  },
-  {
-    "title": "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes",
-    "link": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=30, tm_hour=12, tm_min=55, tm_sec=52, tm_wday=2, tm_yday=364, tm_isdst=0)"
-  },
-  {
-    "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-    "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=30, tm_hour=21, tm_min=7, tm_sec=10, tm_wday=2, tm_yday=364, tm_isdst=0)"
-  },
-  {
-    "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
-    "link": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=30, tm_hour=20, tm_min=5, tm_sec=8, tm_wday=2, tm_yday=364, tm_isdst=0)"
-  },
-  {
-    "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
-    "link": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=30, tm_hour=22, tm_min=31, tm_sec=23, tm_wday=2, tm_yday=364, tm_isdst=0)"
-  },
-  {
-    "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
-    "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=30, tm_hour=12, tm_min=31, tm_sec=35, tm_wday=2, tm_yday=364, tm_isdst=0)"
+    "title": "Chancellor Friedrich Merz of Germany Delivers New Year\u2019s Speech",
+    "link": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=15, tm_min=57, tm_sec=43, tm_wday=3, tm_yday=365, tm_isdst=0)"
   },
   {
     "title": "New Year\u2019s 2027: Celebrations Around the World",
     "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=18, tm_min=44, tm_sec=10, tm_wday=3, tm_yday=365, tm_isdst=0)"
+    "datetime": "time.struct_time(tm_year=2027, tm_mon=1, tm_mday=1, tm_hour=8, tm_min=55, tm_sec=18, tm_wday=4, tm_yday=1, tm_isdst=0)"
   },
   {
     "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
@@ -77,7 +102,12 @@
   {
     "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
     "link": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=18, tm_min=1, tm_sec=58, tm_wday=3, tm_yday=365, tm_isdst=0)"
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=20, tm_min=2, tm_sec=29, tm_wday=3, tm_yday=365, tm_isdst=0)"
+  },
+  {
+    "title": "Iran \u2018Ready for War,\u2019 Foreign Minister Says, as Trump Considers Renewed Strikes",
+    "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=15, tm_min=8, tm_sec=32, tm_wday=3, tm_yday=365, tm_isdst=0)"
   },
   {
     "title": "Street Names and Numbers Are Coming to Rural Canadian Communities",
@@ -85,14 +115,34 @@
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=10, tm_min=1, tm_sec=4, tm_wday=3, tm_yday=365, tm_isdst=0)"
   },
   {
+    "title": "Tour Bus Crash in Turkey Kills at Least 23",
+    "link": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=13, tm_min=0, tm_sec=22, tm_wday=3, tm_yday=365, tm_isdst=0)"
+  },
+  {
     "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
     "link": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=12, tm_min=0, tm_sec=50, tm_wday=3, tm_yday=365, tm_isdst=0)"
   },
   {
+    "title": "How Tehran\u2019s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+    "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=20, tm_min=51, tm_sec=3, tm_wday=3, tm_yday=365, tm_isdst=0)"
+  },
+  {
+    "title": "Cuba\u2019s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
+    "link": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=5, tm_min=1, tm_sec=20, tm_wday=3, tm_yday=365, tm_isdst=0)"
+  },
+  {
     "title": "\u2018The Quiet American\u2019 Is Popular Again, Even if America Has Changed",
     "link": "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=5, tm_min=1, tm_sec=12, tm_wday=3, tm_yday=365, tm_isdst=0)"
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=20, tm_min=22, tm_sec=43, tm_wday=3, tm_yday=365, tm_isdst=0)"
+  },
+  {
+    "title": "Wildfire Was Rare in Highland Scotland. Now It\u2019s Charred, and Scared.",
+    "link": "https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=5, tm_min=1, tm_sec=10, tm_wday=3, tm_yday=365, tm_isdst=0)"
   },
   {
     "title": "Who\u2019s in Charge in Cuba",
@@ -110,6 +160,16 @@
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=5, tm_min=42, tm_sec=27, tm_wday=3, tm_yday=365, tm_isdst=0)"
   },
   {
+    "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
+    "link": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=30, tm_hour=22, tm_min=31, tm_sec=23, tm_wday=2, tm_yday=364, tm_isdst=0)"
+  },
+  {
+    "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
+    "link": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=30, tm_hour=20, tm_min=5, tm_sec=8, tm_wday=2, tm_yday=364, tm_isdst=0)"
+  },
+  {
     "title": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
     "link": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=30, tm_hour=19, tm_min=59, tm_sec=42, tm_wday=2, tm_yday=364, tm_isdst=0)"
@@ -123,6 +183,21 @@
     "title": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland\u2019s Forced Adoptions, Dies at 93",
     "link": "https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html",
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=30, tm_hour=17, tm_min=0, tm_sec=40, tm_wday=2, tm_yday=364, tm_isdst=0)"
+  },
+  {
+    "title": "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes",
+    "link": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=30, tm_hour=12, tm_min=55, tm_sec=52, tm_wday=2, tm_yday=364, tm_isdst=0)"
+  },
+  {
+    "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
+    "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
+    "datetime": "time.struct_time(tm_year=2027, tm_mon=1, tm_mday=1, tm_hour=18, tm_min=56, tm_sec=39, tm_wday=4, tm_yday=1, tm_isdst=0)"
+  },
+  {
+    "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+    "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=30, tm_hour=21, tm_min=7, tm_sec=10, tm_wday=2, tm_yday=364, tm_isdst=0)"
   },
   {
     "title": "How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse",
@@ -190,96 +265,6 @@
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=29, tm_hour=22, tm_min=46, tm_sec=5, tm_wday=1, tm_yday=363, tm_isdst=0)"
   },
   {
-    "title": "Dirtier Air, Dirtier Water",
-    "link": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=29, tm_hour=19, tm_min=53, tm_sec=49, tm_wday=1, tm_yday=363, tm_isdst=0)"
-  },
-  {
-    "title": "Several Cuban Activists Arrested After U.S. Strike",
-    "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=29, tm_hour=19, tm_min=54, tm_sec=1, tm_wday=1, tm_yday=363, tm_isdst=0)"
-  },
-  {
-    "title": "Putin Apologized For Missile Over Finland. Here\u2019s What We Know",
-    "link": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=29, tm_hour=19, tm_min=39, tm_sec=46, tm_wday=1, tm_yday=363, tm_isdst=0)"
-  },
-  {
-    "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-    "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=29, tm_hour=17, tm_min=31, tm_sec=0, tm_wday=1, tm_yday=363, tm_isdst=0)"
-  },
-  {
-    "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
-    "link": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=29, tm_hour=16, tm_min=47, tm_sec=43, tm_wday=1, tm_yday=363, tm_isdst=0)"
-  },
-  {
-    "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
-    "link": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=29, tm_hour=20, tm_min=1, tm_sec=57, tm_wday=1, tm_yday=363, tm_isdst=0)"
-  },
-  {
-    "title": "Law Experts Condemn Strike on Cuba",
-    "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=29, tm_hour=14, tm_min=11, tm_sec=25, tm_wday=1, tm_yday=363, tm_isdst=0)"
-  },
-  {
-    "title": "Europe\u2019s Far-right Parties Split on Trump\u2019s Cuba Strike",
-    "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/europes-far-right-parties-not-quite-unified-on-us-strike-in-cuba",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=29, tm_hour=12, tm_min=44, tm_sec=40, tm_wday=1, tm_yday=363, tm_isdst=0)"
-  },
-  {
-    "title": "Some nations, including U.S. allies, take pains to soften criticism of the Cuba strikes.",
-    "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/britain-france-australia-cuba-condemn",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=29, tm_hour=17, tm_min=57, tm_sec=47, tm_wday=1, tm_yday=363, tm_isdst=0)"
-  },
-  {
-    "title": "Trump\u2019s Strike on Cuba Could Embolden China on Taiwan",
-    "link": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=29, tm_hour=16, tm_min=47, tm_sec=56, tm_wday=1, tm_yday=363, tm_isdst=0)"
-  },
-  {
-    "title": "Here\u2019s the latest.",
-    "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=30, tm_hour=1, tm_min=58, tm_sec=29, tm_wday=2, tm_yday=364, tm_isdst=0)"
-  },
-  {
-    "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
-    "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=29, tm_hour=21, tm_min=17, tm_sec=54, tm_wday=1, tm_yday=363, tm_isdst=0)"
-  },
-  {
-    "title": "\u2018Make It Impossible\u2019: How Ukraine\u2019s Strikes Isolated Russian-Held Crimea",
-    "link": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=29, tm_hour=10, tm_min=1, tm_sec=46, tm_wday=1, tm_yday=363, tm_isdst=0)"
-  },
-  {
-    "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
-    "link": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=29, tm_hour=13, tm_min=35, tm_sec=23, tm_wday=1, tm_yday=363, tm_isdst=0)"
-  },
-  {
-    "title": "\u2018Sex Contracts\u2019 Scandal Roils Colombia and Gustavo Petro",
-    "link": "https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=29, tm_hour=16, tm_min=6, tm_sec=49, tm_wday=1, tm_yday=363, tm_isdst=0)"
-  },
-  {
-    "title": "Many Cubans Worry More About Daily Survival Than Further Attacks",
-    "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=29, tm_hour=13, tm_min=3, tm_sec=0, tm_wday=1, tm_yday=363, tm_isdst=0)"
-  },
-  {
-    "title": "2026 Was a Year of Gold-Fueled Chaos",
-    "link": "https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=30, tm_hour=12, tm_min=28, tm_sec=57, tm_wday=2, tm_yday=364, tm_isdst=0)"
-  },
-  {
-    "title": "Hezbollah Rebuilt With Aid of Ousted Assad\u2019s Regime\u2019s Arms in Syria",
-    "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=29, tm_hour=15, tm_min=51, tm_sec=46, tm_wday=1, tm_yday=363, tm_isdst=0)"
-  },
-  {
     "title": "Do New Year\u2019s resolutions really work? Scientists have a surprising answer",
     "link": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=30, tm_hour=14, tm_min=13, tm_sec=57, tm_wday=2, tm_yday=364, tm_isdst=0)"
@@ -328,6 +313,11 @@
     "title": "Scientists discover a surprisingly human trait in baboons",
     "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=24, tm_hour=10, tm_min=24, tm_sec=55, tm_wday=3, tm_yday=358, tm_isdst=0)"
+  },
+  {
+    "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+    "datetime": "time.struct_time(tm_year=2027, tm_mon=1, tm_mday=1, tm_hour=12, tm_min=53, tm_sec=41, tm_wday=4, tm_yday=1, tm_isdst=0)"
   },
   {
     "title": "Scientists unlock nature\u2019s secret recipe for a rare cancer-fighting compound",
@@ -540,6 +530,11 @@
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=18, tm_hour=2, tm_min=54, tm_sec=17, tm_wday=4, tm_yday=352, tm_isdst=0)"
   },
   {
+    "title": "Why the world\u2019s best coffee could taste worse in the future",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm",
+    "datetime": "time.struct_time(tm_year=2027, tm_mon=1, tm_mday=1, tm_hour=14, tm_min=9, tm_sec=49, tm_wday=4, tm_yday=1, tm_isdst=0)"
+  },
+  {
     "title": "The mummy\u2019s curse may be real, but it\u2019s not supernatural",
     "link": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=27, tm_hour=15, tm_min=58, tm_sec=36, tm_wday=6, tm_yday=361, tm_isdst=0)"
@@ -555,6 +550,11 @@
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=27, tm_hour=15, tm_min=36, tm_sec=54, tm_wday=6, tm_yday=361, tm_isdst=0)"
   },
   {
+    "title": "CERN may have just uncovered the hidden structure of empty space",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
+    "datetime": "time.struct_time(tm_year=2027, tm_mon=1, tm_mday=1, tm_hour=13, tm_min=46, tm_sec=5, tm_wday=4, tm_yday=1, tm_isdst=0)"
+  },
+  {
     "title": "South Pole Telescope reveals the clearest map yet of the invisible universe",
     "link": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=19, tm_hour=14, tm_min=39, tm_sec=40, tm_wday=5, tm_yday=353, tm_isdst=0)"
@@ -563,20 +563,5 @@
     "title": "NASA\u2019s Webb reveals what happened inside a star just hours before it exploded",
     "link": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
     "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=15, tm_min=38, tm_sec=52, tm_wday=3, tm_yday=365, tm_isdst=0)"
-  },
-  {
-    "title": "Explosive cosmic winds could solve one of James Webb\u2019s biggest mysteries",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261214215238.htm",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=31, tm_hour=7, tm_min=19, tm_sec=32, tm_wday=3, tm_yday=365, tm_isdst=0)"
-  },
-  {
-    "title": "James Webb spots a monster black hole from the dawn of time",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=26, tm_hour=10, tm_min=8, tm_sec=27, tm_wday=5, tm_yday=360, tm_isdst=0)"
-  },
-  {
-    "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
-    "datetime": "time.struct_time(tm_year=2026, tm_mon=12, tm_mday=19, tm_hour=2, tm_min=35, tm_sec=19, tm_wday=5, tm_yday=353, tm_isdst=0)"
   }
 ]
